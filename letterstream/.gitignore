@@ -1,0 +1,6 @@
+# never commit: secrets, letters, run history
+.env
+.env.*
+*.pdf
+ledger.jsonl
+node_modules/
